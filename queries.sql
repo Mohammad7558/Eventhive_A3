@@ -1,6 +1,3 @@
--- B8A3 - EventHive SQL Queries
--- Run schema.sql and sample_data.sql first.
-
 -- Query 1: Booking History
 SELECT
     b.id AS booking_id,
