@@ -23,7 +23,7 @@ CREATE TABLE events (
     location VARCHAR(150) NOT NULL,
     total_seats INTEGER NOT NULL CHECK (total_seats > 0),
     available_seats INTEGER NOT NULL,
-    price NUMERIC(10, 2) NOT NULL DEFAULT 0.00 CHECK (price >= 0),
+    price NUMERIC(10, 2) NOT NULL CHECK (price >= 0),
     organizer_id INTEGER NOT NULL REFERENCES users(id),
     created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,

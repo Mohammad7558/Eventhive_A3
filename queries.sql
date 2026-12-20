@@ -1,5 +1,5 @@
 -- B8A3 - EventHive SQL Queries
--- Run these queries after schema.sql and sample_data.sql.
+-- Run schema.sql and sample_data.sql first.
 
 -- Query 1: Booking History
 SELECT
