@@ -30,13 +30,3 @@ You need PostgreSQL and a database program such as pgAdmin or Beekeeper Studio.
 2. Run `schema.sql` in that database.
 3. Add the example rows from the assignment's `QUERY.md` if you want to compare your results.
 4. Run the four queries in `queries.sql`.
-
-## What to submit
-
-Submit these three public links:
-
-1. **GitHub repository:** Keep `README.md` and `queries.sql` in the main folder.
-2. **ERD:** Share a diagram showing the three tables, their fields and types, keys, rules, and labeled relationships.
-3. **Viva video:** Answer all four questions. Say the question number, keep your face visible, do not share your screen, and make each answer 2–4 minutes long.
-
-Before submitting, open each link in a private or incognito browser window to make sure other people can access it.
