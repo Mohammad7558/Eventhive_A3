@@ -80,7 +80,7 @@ The organizer relationship is separate from attendance. An organizer can book ti
 
 ## ERD
 
-[EventHive ERD](<PASTE-YOUR-ERD-LINK-HERE>)
+[EventHive ERD](https://dbdiagram.io/d/6b280435a0e1079a3aa2a849)
 
 ## queries.sql Explanation
 
