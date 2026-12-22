@@ -152,7 +152,7 @@ You need PostgreSQL and a database tool such as pgAdmin or Beekeeper Studio.
 
 ## Viva Video
 
-[EventHive Viva Video](<PASTE-YOUR-VIDEO-LINK-HERE>)
+[EventHive Viva Video](https://drive.google.com/drive/folders/1J-TSj1kI9jyfsVVd_pL19k9n5RtSN5uL?usp=sharing)
 
 ## Conclusion
 
